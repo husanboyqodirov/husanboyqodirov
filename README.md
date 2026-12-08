@@ -113,11 +113,11 @@ also:      [Windows desktop apps (Rust), Android (Meta-certified), web backends,
       <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>💬 <a href="https://github.com/husanboyqodirov/Conwis">Conwis</a></h3>
-      <i>Converse without struggles</i>: an Android app written in Kotlin.
+      <h3>💬 <a href="https://github.com/Softromeda/HangulSuggest">HangulSuggest</a></h3>
+      Korean word suggestions and spelling fixes while typing anywhere on Windows
       <br/><br/>
-      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
     </td>
   </tr>
 </table>
